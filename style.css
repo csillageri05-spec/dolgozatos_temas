@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+main{
+    background-image: url(kepek/background.jfif);
+    display: grid;
+    grid-template-areas: 
+    'h h h'
+    'n n n'
+    'as ar ar'
+    'f f f ';
+    
+}
+header{
+    text-align: center;
+    background-color: rgb(0, 184, 122);
+    color: aliceblue;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    grid-area: h;
+}
+nav{
+    background-color: rgb(0, 117, 78);
+    color: aliceblue;
+    grid-area: n;
+}
+article{
+    border: hidden;
+    border-radius: 20%;
+    grid-area: ar;
+}
+aside{
+    grid-area: as;
+}
+footer{
+    text-align: center;
+    grid-area: f;
+}
+article h3{
+    border: hidden;
+    background-color: antiquewhite;
+    color: rgb(0, 117, 78);
+}
+img{
+    width: 100%;
+    border-radius: 5%;
+}
+@media (min-width: 600px) {
+  header {grid-area: 1 / span 6;}
+  nav {grid-area: 2 / span 1;}
+  article {grid-area: 2 / span 4;}
+  aside {grid-area: 2 / span 1;}
+  footer {grid-area: 3 / span 6;}
+}
